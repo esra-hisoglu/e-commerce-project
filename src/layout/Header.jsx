@@ -1,5 +1,6 @@
 import { Search, ShoppingCart, ListSortDescending, Phone, Mail, ChevronDown, User, Heart } from "lucide-react";
 import { FaInstagram, FaFacebook, FaYoutube, FaTwitter } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 function Header() {
   return (
@@ -61,10 +62,10 @@ function Header() {
                 font-[Montserrat] font-normal
                 text-[30px] leading-[45px]
                 tracking-[0.2px] text-[#737373] lg:font-bold lg:text-[14px] lg:leading-[24px]">
-            <a href="/">Home</a>
-            <a href="/product" className="lg:hidden">Product</a>
+            <Link to="/">Home</Link>
+            <Link to="/shop" className="lg:hidden">Product</Link>
             <a href="/pricing" className="lg:hidden">Pricing</a>
-            <a href="/shop" className="hidden lg:flex items-center">Shop <ChevronDown /></a>
+            <Link to="/shop" className="hidden lg:flex items-center">Shop <ChevronDown /></Link>
             <a href="/about" className="hidden lg:block">About</a>
             <a href="/blog" className="hidden lg:block">Blog</a>
             <a href="/contact">Contact</a>
