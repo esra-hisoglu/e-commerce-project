@@ -1,7 +1,11 @@
+import ShopTitle from "../components/ShopTitle.jsx";
+import ShopCategories from "../components/ShopCategories.jsx";
+
 export default function ShopPage(){
     return(
         <div>
-            Shop Page
+            <ShopTitle />
+            <ShopCategories />
         </div>
     )
 }
