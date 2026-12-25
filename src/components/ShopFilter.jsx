@@ -3,8 +3,8 @@ import { LayoutGrid, ListChecks } from "lucide-react";
 export default function ShopFilter(){
     return(
         <div className="flex flex-col items-center w-full bg-[#FFFFFF] overflow-hidden">
-            <div className="flex flex-col w-full items-center py-[24px] overflow-hidden">
-                <div className="flex flex-col w-fit items-center gap-[24px] overflow-hidden">
+            <div className="flex flex-col w-full items-center py-[24px] overflow-hidden lg:max-w-[1050px]">
+                <div className="flex flex-col w-fit items-center gap-[24px] overflow-hidden lg:flex-row lg:w-full lg:max-w-[1049px] lg:gap-0 lg:justify-between">
                     <div className="flex flex-row w-fit justify-start items-center gap-[15px] px-[1px]">
                         <h6 className="font-[Montserrat] font-bold text-[14px] leading-[24px] tracking-[0.2px] text-[#737373]">
                             Showing all 12 results</h6>
