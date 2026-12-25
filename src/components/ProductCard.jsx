@@ -1,10 +1,10 @@
 import React from "react";
 import productCover from "../assets/product-cover.png";
 
-export default function ProductCard() {
+export default function ProductCard({isShopPage = false}) {
     return(
         <div className="flex flex-col w-full bg-white overflow-hidden">
-            <div className="w-full h-[427px] overflow-hidden">
+            <div className={`w-full h-[427px] overflow-hidden ${isShopPage ? "lg:h-[300px]" : ""}`}>
                 <img src={productCover} alt="product-card" className="w-full h-full object-cover" />
             </div>
             <div className="flex flex-col w-full items-center gap-[10px] px-[25px] pb-[35px] pt-[25px] overflow-hidden">
