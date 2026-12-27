@@ -21,7 +21,7 @@ import { Link, useLocation } from "react-router-dom";
 
 function Header() {
   const location = useLocation();
-  const isShopPage = location.pathname === "/shop";
+  const isShopPage = location.pathname === "/shop" || location.pathname === "/product";
 
   return (
     <header className="flex flex-col bg-white">

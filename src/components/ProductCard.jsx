@@ -1,9 +1,10 @@
 import React from "react";
 import productCover from "../assets/product-cover.png";
+import {Link} from "react-router-dom";
 
 export default function ProductCard({isShopPage = false}) {
     return(
-        <div className="flex flex-col w-full bg-white overflow-hidden">
+        <Link to="/product" className="flex flex-col w-full bg-white overflow-hidden">
             <div className={`w-full h-[427px] overflow-hidden ${isShopPage ? "lg:h-[300px]" : ""}`}>
                 <img src={productCover} alt="product-card" className="w-full h-full object-cover" />
             </div>
@@ -29,6 +30,6 @@ export default function ProductCard({isShopPage = false}) {
                     <div className="w-[16px] h-[16px] rounded-full bg-[#252B42]"></div>
                 </div>
             </div>
-        </div>
+        </Link>
     )
 }
