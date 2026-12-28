@@ -1,5 +1,8 @@
 import ProductBreadcrumb from "../components/ProductBreadcrumb";
 import ProductDetail from "../components/ProductDetail";
+import ProductDescription from "../components/ProductDescription";
+import RelatedProducts from "../components/RelatedProducts";
+import Clients from "../components/Clients";
 
 export default function ProductDetailPage(){
     return(
@@ -8,6 +11,9 @@ export default function ProductDetailPage(){
                 <ProductBreadcrumb />
             </div>
             <ProductDetail />
+            <ProductDescription />
+            <RelatedProducts />
+            <Clients />
         </div>
     )
 }
