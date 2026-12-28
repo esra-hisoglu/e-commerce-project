@@ -1,5 +1,4 @@
-import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import ProductBreadcrumb from "./ProductBreadcrumb";
 
 export default function ShopTitle(){
     return(
@@ -10,13 +9,7 @@ export default function ShopTitle(){
                     text-[#252B42]">Shop</h2>
                 </div>
                 <div className="flex flex-col w-full items-center gap-[5px] overflow-hidden lg:max-w-[509px] lg:items-end">
-                    <div className="flex flex-row w-fit items-center justify-start gap-[15px] py-[10px] overflow-hidden">
-                        <Link to="/" className="font-[Montserrat] font-bold text-[14px] leading-[24px] tracking-[0.2px] 
-                        text-[#252B42]">Home</Link>
-                        <ChevronRight className="w-[16px] h-[16px] text-[#BDBDBD]" />
-                        <h6 className="font-[Montserrat] font-bold text-[14px] leading-[24px] tracking-[0.2px] text-[#737373] lg:text-[#BDBDBD]">
-                            Shop</h6>
-                    </div>
+                    <ProductBreadcrumb />
                 </div>
             </div>
         </div>
