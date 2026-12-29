@@ -1,6 +1,7 @@
 import HomePage from "../pages/HomePage";
 import ShopPage from "../pages/ShopPage";
 import ProductDetailPage from "../pages/ProductDetailPage";
+import ContactPage from "../pages/ContactPage";
 import { Switch, Route } from "react-router-dom";
 
 export default function PageContent() {
@@ -15,6 +16,9 @@ export default function PageContent() {
                 </Route>
                 <Route exact path="/product">
                     <ProductDetailPage />
+                </Route>
+                <Route exact path="/contact">
+                    <ContactPage />
                 </Route>
             </Switch>
         </main>
