@@ -1,4 +1,5 @@
 import { FaInstagram, FaFacebook, FaTwitter } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 export default function Footer() {
     return (
@@ -27,6 +28,8 @@ export default function Footer() {
                             <div className="flex flex-col items-start justify-start gap-[10px]">
                                 <a href="" className="font-[Montserrat] font-bold text-[14px] leading-[24px] tracking-[0.2px] text-[#737373]">
                                     About Us</a>
+                                <Link to="/team" className="font-[Montserrat] font-bold text-[14px] leading-[24px] tracking-[0.2px] text-[#737373]">
+                                    Our Team</Link>
                                 <a href="" className="font-[Montserrat] font-bold text-[14px] leading-[24px] tracking-[0.2px] text-[#737373]">
                                     Carrier</a>
                                 <a href="" className="font-[Montserrat] font-bold text-[14px] leading-[24px] tracking-[0.2px] text-[#737373]">
