@@ -157,7 +157,7 @@ function Header() {
               Blog
             </a>
 
-            <a href="/contact">Contact</a>
+            <Link to="/contact">Contact</Link>
 
             <a
               href="/pages"
